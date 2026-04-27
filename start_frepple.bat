@@ -1,6 +1,6 @@
 @echo off
 chcp 65001 >nul
-cd /d "d:\src\frepple"
+cd /d "%~dp0"
 
 echo.
 echo ========================================
@@ -9,7 +9,7 @@ echo ========================================
 echo.
 
 echo [1/4] Entering project directory...
-cd /d "d:\src\frepple"
+cd /d "%~dp0"
 if errorlevel 1 (
     echo      ERROR: Failed to enter project directory
     pause
