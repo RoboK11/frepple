@@ -153,7 +153,8 @@ class Command(BaseCommand):
     def handle(self, **options):
         # Set the server timezone to the TIME_ZONE parameter of djangosettings
         os.environ["TZ"] = settings.TIME_ZONE
-        time.tzset()
+        if hasattr(time, 'tzset'):
+            time.tzset()
 
         # Pick up the options
         now = datetime.now()
@@ -342,9 +343,15 @@ class Command(BaseCommand):
             os.environ["PYTHONPATH"] = os.path.normpath(settings.FREPPLE_APP)
 
             if options["background"] or options["daemon"]:
-                subprocess.Popen(["frepple", cmd], preexec_fn=setlimits)
+                if os.name == 'nt':
+                    subprocess.Popen(["frepple", cmd])
+                else:
+                    subprocess.Popen(["frepple", cmd], preexec_fn=setlimits)
             else:
-                ret = subprocess.call(["frepple", cmd], preexec_fn=setlimits)
+                if os.name == 'nt':
+                    ret = subprocess.call(["frepple", cmd])
+                else:
+                    ret = subprocess.call(["frepple", cmd], preexec_fn=setlimits)
                 if ret != 0 and ret != 2:
                     # Return code 0 is a successful run
                     # Return code is 2 is a run cancelled by a user. That's shown in the status field.
