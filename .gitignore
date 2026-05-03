@@ -44,3 +44,6 @@ venv
 *.egg-info
 /freppledb/forecast/frontend/node_modules
 /freppledb/common/frontend/node_modules
+/data/rawdata
+/data/input
+/data/output
