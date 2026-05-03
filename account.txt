@@ -1,2 +1,2 @@
-username: superadmin
-passw0rd: P@ssw0rd
+superuser-shavwjli2101: superadmin/P@ssw0rd
+superuser-alienvare: postgres/P@ssw0rd
