@@ -36,7 +36,7 @@ if exist "venv\Scripts\activate.bat" (
 
 echo.
 echo [3/4] Configuring database connection...
-set POSTGRES_HOST=shavwjli2101
+set POSTGRES_HOST=localhost
 set POSTGRES_PORT=5432
 set POSTGRES_USER=postgres
 set POSTGRES_PASSWORD=P@ssw0rd

@@ -1,12 +1,14 @@
+shavwjli2101:5432
+dbname:frepple
 username: superadmin
+passw0rd: P@ssw0rd
+
+alienvare:5432
+dbname:frepple
+username: postgres
 passw0rd: P@ssw0rd
 
 shavwjli2101:5432
 dbname:frepple
 username: admin
-passw0rd: P@ssw0rd
-
-shavwjli2101:5432
-dbname:frepple
-username: postgres
 passw0rd: P@ssw0rd

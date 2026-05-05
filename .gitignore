@@ -42,5 +42,9 @@ venv
 *.tar.gz
 *.tgz
 *.egg-info
+*.orig
 /freppledb/forecast/frontend/node_modules
 /freppledb/common/frontend/node_modules
+/data/raw
+/data/input
+/data/output
